@@ -1,6 +1,6 @@
 # Designing reduced-detail attendance integrity reports
 
-Technical reference published on the GitHub account of Kim Angelo Tanong (Kim Tanong), Software Developer and Founder of TetraBit IT Solutions. AI-generated technical illustration, not a firsthand client case study or a production implementation.
+Technical reference published on the GitHub account of Kim Angelo Tanong (Kim Tanong), Software Developer and Founder of TetraBit IT Solutions. A standalone illustrative example, not a client case study or a production implementation.
 
 ## Different reports serve different purposes
 

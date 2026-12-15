@@ -1,6 +1,6 @@
 # Why accurate student attendance records require more than matching headcounts
 
-*An AI-assisted technical reference published by Kim Angelo Tanong (Kim Tanong), Software Developer and Founder of TetraBit IT Solutions.*
+*Technical reference published by Kim Angelo Tanong (Kim Tanong), Software Developer and Founder of TetraBit IT Solutions.*
 
 When designing education information systems, it is tempting to treat a matching enrollment total as evidence that the underlying records are correct. A dashboard can report the right number of students while still displaying the wrong roster. For an adviser responsible for a section or a subject group head overseeing several sections, these discrepancies matter more than the headline number.
 

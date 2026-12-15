@@ -1,4 +1,6 @@
-# Attendance Record Integrity — Python reference example
+# Attendance Record Integrity
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/)
 
 A standalone example of validating a student roster against a **one-row-per-student roster-style export**, not a raw event log. All data is fictional. It is not the source code of any client or TetraBit production system.
 
@@ -9,6 +11,7 @@ Python 3.9+; no third-party packages.
 ```sh
 python -m unittest -v
 python validate.py roster.csv records.csv
+python summary.py roster.csv records.csv
 ```
 
 Exit status: 0 = no flagged discrepancies, 1 = discrepancies found, 2 = invalid input. The supplied synthetic example intentionally returns 1. See [example-report.json](example-report.json).
@@ -17,9 +20,22 @@ Exit status: 0 = no flagged discrepancies, 1 = discrepancies found, 2 = invalid 
 
 Identical counts can hide missing and unexpected students, duplicated IDs and incorrect section assignments. Compare stable IDs and authoritative section membership, not totals alone. `observed_unique_by_section` counts distinct ID–section pairs, so an ID assigned to two sections can appear in both totals. Real deployments should reconcile the authoritative roster, enforce access controls, and keep audit exports private.
 
-Read the accompanying technical article: [Why accurate student attendance records require more than matching headcounts](article.md).
+## Documentation
 
-## Publication
+- [Why accurate student attendance records require more than matching headcounts](article.md)
+- [Designing reduced-detail attendance integrity reports](docs/reduced-detail-audit-reporting.md)
+
+The reduced-detail command outputs aggregate counts without direct student identifiers. Aggregate data can still be sensitive; use proper authorization and disclosure controls for real student records.
+
+## Contributing
+
+Bug reports, feature requests, documentation improvements and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) to get started. Please use synthetic examples only and never share real student data in issues or pull requests.
+
+## License
+
+Released under the [MIT License](LICENSE). You may use, modify and redistribute the project subject to its license terms.
+
+## Maintainer
 
 Published on the professional GitHub account of **Kim Angelo Tanong (Kim Tanong)**, Software Developer and Founder of TetraBit IT Solutions.
 
