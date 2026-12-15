@@ -1,0 +1,41 @@
+name: Package verification
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -v
+      - run: python -m pip install build twine
+      - run: python -m build
+      - run: python -m twine check --strict dist/*
+      - name: Verify installed wheel outside source checkout
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m venv "$RUNNER_TEMP/package-test"
+          venv="$RUNNER_TEMP/package-test"
+          "$venv/bin/python" -m pip install dist/*.whl
+          cd "$RUNNER_TEMP"
+          "$venv/bin/python" -c 'from attendance_record_integrity import audit, summarize; assert summarize(audit([("A","X")],[("A","X")]))["missing_students"] == 0'
+          "$venv/bin/attendance-audit" --help
+          "$venv/bin/attendance-summary" --help
+          printf 'student_id,section\nA,X\n' > roster.csv
+          "$venv/bin/attendance-audit" roster.csv roster.csv
+          "$venv/bin/attendance-summary" roster.csv roster.csv
+      - uses: actions/upload-artifact@v4
+        with:
+          name: python-distributions
+          path: dist/
+          if-no-files-found: error

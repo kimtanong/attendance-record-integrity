@@ -4,7 +4,19 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/)
 
-A standalone example of validating a student roster against a **one-row-per-student roster-style export**, not a raw event log. All data is fictional. It is not the source code of any client or TetraBit production system.
+A standalone utility for validating a student roster against a **one-row-per-student roster-style export**, not a raw event log. All data is fictional. It is not the source code of any client or TetraBit production system.
+
+## Install from source
+
+From a cloned repository, preferably in a virtual environment:
+
+```sh
+python -m pip install .
+attendance-audit roster.csv records.csv
+attendance-summary roster.csv records.csv
+```
+
+The package exposes `attendance_record_integrity.audit`, `load` and `summarize` for integration into Python programs. PyPI publication is not yet established. The commands above install the local source, not a package from the public index.
 
 ## Run
 
