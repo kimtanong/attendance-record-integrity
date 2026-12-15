@@ -6,6 +6,14 @@
 
 A standalone utility for validating a student roster against a **one-row-per-student roster-style export**, not a raw event log. All data is fictional. It is not the source code of any client or TetraBit production system.
 
+## Install from PyPI
+
+```sh
+python -m pip install attendance-record-integrity
+```
+
+[Public PyPI package](https://pypi.org/project/attendance-record-integrity/) · Published version: 0.2.0.
+
 ## Download and install
 
 See [GitHub Releases](https://github.com/kimtanong/attendance-record-integrity/releases) for versioned distributions. Starting with v0.2.0, releases are configured to include a Python wheel and source distribution. Download the wheel and its checksum file, verify the checksum, and install it with `python -m pip install /path/to/downloaded.whl` (replace the path with the actual filename).
@@ -20,7 +28,7 @@ attendance-audit roster.csv records.csv
 attendance-summary roster.csv records.csv
 ```
 
-The package exposes `attendance_record_integrity.audit`, `load` and `summarize` for integration into Python programs. PyPI publication is not yet established. The commands above install the local source, not a package from the public index.
+The package exposes `attendance_record_integrity.audit`, `load` and `summarize` for integration into Python programs. The commands above install the local source rather than the published PyPI distribution.
 
 ## Run
 
