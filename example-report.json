@@ -1,0 +1,28 @@
+{
+  "expected_students": 3,
+  "unique_recorded_students": 3,
+  "missing_ids": [
+    "S002"
+  ],
+  "unexpected_ids": [
+    "S004"
+  ],
+  "duplicate_ids": [
+    "S001"
+  ],
+  "section_mismatches": [
+    {
+      "student_id": "S001",
+      "expected": "Alpha",
+      "observed": "Beta"
+    }
+  ],
+  "expected_by_section": {
+    "Alpha": 2,
+    "Beta": 1
+  },
+  "observed_unique_by_section": {
+    "Alpha": 2,
+    "Beta": 1
+  }
+}
