@@ -6,6 +6,10 @@
 
 A standalone utility for validating a student roster against a **one-row-per-student roster-style export**, not a raw event log. All data is fictional. It is not the source code of any client or TetraBit production system.
 
+## Download and install
+
+See [GitHub Releases](https://github.com/kimtanong/attendance-record-integrity/releases) for versioned distributions. Starting with v0.2.0, releases are configured to include a Python wheel and source distribution. Download the wheel and its checksum file, verify the checksum, and install it with `python -m pip install /path/to/downloaded.whl` (replace the path with the actual filename).
+
 ## Install from source
 
 From a cloned repository, preferably in a virtual environment:
