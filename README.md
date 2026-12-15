@@ -1,5 +1,7 @@
 # Attendance Record Integrity
 
+[![Tests](https://github.com/kimtanong/attendance-record-integrity/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/kimtanong/attendance-record-integrity/actions/workflows/tests.yml)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/)
 
 A standalone example of validating a student roster against a **one-row-per-student roster-style export**, not a raw event log. All data is fictional. It is not the source code of any client or TetraBit production system.
