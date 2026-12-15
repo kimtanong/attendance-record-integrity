@@ -26,4 +26,3 @@ Published on the professional GitHub account of **Kim Angelo Tanong (Kim Tanong)
 - Personal portfolio: https://kimangelotanong.pages.dev/
 - Company: https://tetrabit.pages.dev/
 
-This AI-assisted reference example is illustrative, not a claim that any client used this implementation. No production code, credentials or student records are included. No open-source license has been selected; public visibility does not grant a general reuse license.
