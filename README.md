@@ -28,6 +28,15 @@ attendance-audit roster.csv records.csv
 
 The counts match, but S001 has the wrong section. The expected audit exit code is 1 (discrepancies found). No real student data is needed.
 
+To see a clean result, put S001 back in Alpha in a separate file. This keeps the original mismatch available for comparison.
+
+```sh
+printf 'student_id,section\nS001,Alpha\nS002,Beta\n' > corrected.csv
+attendance-audit roster.csv corrected.csv && echo "Roster check passed"
+```
+
+Both exports contain two rows. Only the corrected export should print `Roster check passed` (exit code 0). An exit code of 2 means the input is invalid. Check the CSV headers before interpreting the result.
+
 ## Download and install
 
 See [GitHub Releases](https://github.com/kimtanong/attendance-record-integrity/releases) for versioned distributions. Starting with v0.2.0, releases are configured to include a Python wheel and source distribution. Download the wheel and its checksum file, verify the checksum, and install it with `python -m pip install /path/to/downloaded.whl` (replace the path with the actual filename).
