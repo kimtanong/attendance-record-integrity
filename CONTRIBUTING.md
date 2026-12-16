@@ -15,7 +15,7 @@ Open an [issue](https://github.com/kimtanong/attendance-record-integrity/issues/
 5. Update documentation if behavior changes.
 6. Open a pull request against the main branch and explain the change.
 
-Keep contributions respectful, focused and independently reviewable. By submitting a contribution, you agree to license it under the project's MIT License.
+Follow the [Code of Conduct](CODE_OF_CONDUCT.md). Keep contributions respectful, focused and independently reviewable. By submitting a contribution, you agree to license it under the project's MIT License.
 
 ## Privacy and security
 
