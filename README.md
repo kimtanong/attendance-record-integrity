@@ -1,5 +1,7 @@
 # Attendance Record Integrity
 
+[![PyPI version](https://img.shields.io/pypi/v/attendance-record-integrity)](https://pypi.org/project/attendance-record-integrity/) [![Package checks](https://github.com/kimtanong/attendance-record-integrity/actions/workflows/package.yml/badge.svg?branch=main)](https://github.com/kimtanong/attendance-record-integrity/actions/workflows/package.yml)
+
 [![Tests](https://github.com/kimtanong/attendance-record-integrity/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/kimtanong/attendance-record-integrity/actions/workflows/tests.yml)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/)
@@ -13,6 +15,18 @@ python -m pip install attendance-record-integrity
 ```
 
 [Public PyPI package](https://pypi.org/project/attendance-record-integrity/) · Published version: 0.2.0.
+
+## Try it in a minute
+
+Create two small fictional CSV files in an empty working directory:
+
+```sh
+printf 'student_id,section\nS001,Alpha\nS002,Beta\n' > roster.csv
+printf 'student_id,section\nS001,Beta\nS002,Beta\n' > records.csv
+attendance-audit roster.csv records.csv
+```
+
+The counts match, but S001 has the wrong section. The expected audit exit code is 1 (discrepancies found). No real student data is needed.
 
 ## Download and install
 
